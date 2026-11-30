@@ -31,6 +31,7 @@ See [DATA_REGISTER.md](DATA_REGISTER.md). Raw data is not re-hosted here.
 See [AI_USE.md](AI_USE.md).
 
 ## Reproduce
+Tested with Python 3.15.2.
 ```bash
 git clone https://github.com/abd2467/hotel-overbooking.git
 cd hotel-overbooking
