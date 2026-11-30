@@ -35,7 +35,12 @@ reviews:
         Check that every number shown on screen is labelled with its unit and what it assumes.
     - path: "**/*.md"
       instructions: |
-        Every figure in a write-up must come from code in this repo. Flag numbers with no source.
+        Every figure in a write-up must be one of three kinds:
+        (1) a result, computed by code in this repo;
+        (2) a published figure, with its source cited (for example the paper's cancellation rates);
+        (3) an assumption or chosen parameter, labelled as an assumption (for example the flat 5% baseline rule).
+        Flag any figure that fits none of these, or a result with no code behind it.
+        Do not ask for code to be written before the project day that builds it; check the plan in notes/01_PROJECT_MAP.md.
 
   auto_review:
     enabled: true
